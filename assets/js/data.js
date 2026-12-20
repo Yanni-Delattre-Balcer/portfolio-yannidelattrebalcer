@@ -4,7 +4,7 @@
  * Dernière mise à jour : Dimanche 20 décembre 2026
  */
 const PORTFOLIO_DATA = {
-  "last_updated": "2026-12-20T21:05:59.530674",
+  "last_updated": "2026-12-20T22:10:56.877221",
   "profile": {
     "name": "Yanni Delattre Balcer",
     "title": "Étudiant BUT R&T",
@@ -140,17 +140,39 @@ const PORTFOLIO_DATA = {
       "year": 2026,
       "description": "J'ai créé Kdufoot pour aider les entraîneurs de football à gagner du temps.",
       "stack": [
+        "Python",
+        "CSS",
         "TypeScript",
-        "HTML",
         "JavaScript",
         "Shell",
-        "CSS",
-        "Python"
+        "HTML"
       ],
       "github_url": "https://github.com/Yanni-Delattre-Balcer/KduFoot",
       "image": null,
       "details_url": "https://github.com/Yanni-Delattre-Balcer/KduFoot",
       "last_updated": "2026-04-23",
+      "source": "github"
+    },
+    {
+      "id": "github-caisseautomatique2026",
+      "title": "caisse_automatique_2026",
+      "category": "Web",
+      "filter_class": "filter-development",
+      "status": "en_cours",
+      "year": 2026,
+      "description": "Bienvenue sur le projet **Caisse Automatique Universelle 2026** ! Il s'agit d'une application de point de vente (POS) ultra-moderne, conçue pour offrir une expérience \"Apple-Grade\", robuste, réactive, et capable de fonctionner en mode hors-ligne.",
+      "stack": [
+        "JavaScript",
+        "TypeScript",
+        "PLpgSQL",
+        "HTML",
+        "Batchfile",
+        "CSS"
+      ],
+      "github_url": "https://github.com/Yanni-Delattre-Balcer/caisse_automatique_2026",
+      "image": null,
+      "details_url": "https://github.com/Yanni-Delattre-Balcer/caisse_automatique_2026",
+      "last_updated": "2026-04-25",
       "source": "github"
     },
     {
