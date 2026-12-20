@@ -214,3 +214,15 @@
 2026-12-14 07:24:30,747 [INFO] Historique mis à jour : /home/runner/work/portfolio-yannidelattrebalcer/portfolio-yannidelattrebalcer/scripts/logs/update_history.log
 2026-12-14 07:24:30,748 [INFO] Historique JSON mis à jour : /home/runner/work/portfolio-yannidelattrebalcer/portfolio-yannidelattrebalcer/scripts/logs/history.json
 2026-12-14 07:24:30,748 [INFO] Portfolio updater terminé avec succès
+2026-12-20 21:05:59,581 [INFO] ============================================================
+2026-12-20 21:05:59,581 [INFO] Démarrage du portfolio updater
+2026-12-20 21:05:59,581 [INFO] ============================================================
+2026-12-20 21:05:59,581 [INFO] portfolio_data.json chargé et valide
+2026-12-20 21:05:59,588 [INFO] Date : Dimanche 20 décembre 2026 (2026-12-20)
+2026-12-20 21:05:59,590 [INFO] data.js généré : /home/runner/work/portfolio-yannidelattrebalcer/portfolio-yannidelattrebalcer/assets/js/data.js
+2026-12-20 21:05:59,590 [INFO] Meta last-updated mise à jour dans index.html
+2026-12-20 21:05:59,591 [INFO] Meta last-updated mise à jour dans index_en.html
+2026-12-20 21:05:59,592 [INFO] sitemap.xml généré : /home/runner/work/portfolio-yannidelattrebalcer/portfolio-yannidelattrebalcer/sitemap.xml
+2026-12-20 21:05:59,593 [INFO] Historique mis à jour : /home/runner/work/portfolio-yannidelattrebalcer/portfolio-yannidelattrebalcer/scripts/logs/update_history.log
+2026-12-20 21:05:59,593 [INFO] Historique JSON mis à jour : /home/runner/work/portfolio-yannidelattrebalcer/portfolio-yannidelattrebalcer/scripts/logs/history.json
+2026-12-20 21:05:59,593 [INFO] Portfolio updater terminé avec succès
